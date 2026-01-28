@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inteligencia Artificial y Robótica</title>
+
+    <!-- Estilos de la página -->
+    <style>
+        body {
+            background-color: #e6f2ff; /* Color de fondo */
+            font-family: Arial;
+            text-align: center; /* Alineación centrada */
+        }
+        h1 {
+            color: darkblue;
+            font-size: 40px;
+            font-family: Georgia;
+        }
+        h2 {
+            color: #333;
+            font-size: 28px;
+        }
+        p {
+            font-size: 18px;
+        }
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 80%;
+        }
+        table, th, td {
+            border: 2px solid black;
+            padding: 10px;
+        }
+        button {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Título principal -->
+    <h1>Inteligencia Artificial y Robótica</h1>
+
+    <!-- Objetivo -->
+    <h2>Objetivo</h2>
+    <p>Explicar qué es la inteligencia artificial y la robótica, sus usos, ventajas y su impacto en la sociedad.</p>
+
+    <!-- Definición del tema -->
+    <h2>Definición</h2>
+    <p>La Inteligencia Artificial permite que las máquinas piensen y aprendan. La robótica se encarga de crear robots que realizan tareas automáticas.</p>
+
+    <!-- Imágenes -->
+    <h2>Imágenes</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Robot.jpg" width="250">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/AI_brain.jpg" width="250">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Industrial_robot.jpg" width="250">
+
+    <!-- Video -->
+    <h2>Video sobre el tema</h2>
+    <a href="https://www.youtube.com/watch?v=2ePf9rue1Ao" target="_blank">Ver video de Inteligencia Artificial</a>
+
+    <!-- Tabla -->
+    <h2>Tabla informativa</h2>
+    <table>
+        <tr>
+            <th>Tipo</th>
+            <th>Definición</th>
+            <th>Ejemplo</th>
+        </tr>
+        <tr>
+            <td>IA</td>
+            <td>Sistemas que aprenden y toman decisiones</td>
+            <td>Alexa</td>
+        </tr>
+        <tr>
+            <td>Robótica</td>
+            <td>Máquinas programadas para tareas automáticas</td>
+            <td>Robot industrial</td>
+        </tr>
+    </table>
+
+    <!-- Botón salir -->
+    <br><br>
+    <button onclick="window.close()">Salir de la página</button>
+
+</body>
+</html>
